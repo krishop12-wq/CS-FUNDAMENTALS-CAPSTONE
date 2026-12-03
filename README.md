@@ -1,0 +1,5 @@
+THIS REPOSITORY CS FUNDAMENTALS CAPSTONE IS FOR THE CAPSTONE PROJECT GIVEN BY RESPECTED ANKIT SRIVASTAV SIR:
+IN THIS REPO LAB 1.1 TO 1.6 IS FOR LAB 1 WHICH IS Computer System Exploration & Binary Representation
+FROM CS LAB 2.1 TO 2.6 IS OF Linux Environment & Shell Scripting
+FROM 3.1 TO 3.6 IS OF LAB 3 WHICH IS GitHub Collaboration & API Interaction
+AND LAB FROM 4.1 TO 3.6 IS OF  Developer Portfolio & Career Roadmap 
